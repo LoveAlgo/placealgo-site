@@ -1,5 +1,8 @@
 # Jekyll settings for GitHub Pages
 title: Placealgo
+url: "https://www.placealgo.com"
+plugins:
+  - jekyll-sitemap
 exclude:
   - README.md
 defaults:

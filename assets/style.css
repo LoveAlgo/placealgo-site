@@ -713,3 +713,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ari
 .page-content hr { border: none; border-top: 1px solid #eee; margin: 3rem 0 2rem; }
 .page-content p em:only-child { color: #555; }
 .welcome-intro p { margin-bottom: 20px; color: #555; }
+
+/* Footer: 10pt text, underlined author link */
+.footer-content { font-size: 10pt; }
+.footer-content .author-link { text-decoration: underline; }
